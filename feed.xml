@@ -5,6 +5,42 @@
 <description>Museが毎朝収集する「AIネイティブな組織」関連記事のコレクション</description>
 <language>ja</language>
 <item>
+<title>NTTドコモ×日立が協創で挑む、AIを中核とした社会インフラ変革 【前編】人とAIの「共進化」により安定運用と成長の持続を（日立、2026/11/30）</title>
+<link>https://www.hitachi.com/ja-jp/products/digital/highlights/insights/salon/dh260005/</link>
+<guid isPermaLink="true">https://www.hitachi.com/ja-jp/products/digital/highlights/insights/salon/dh260005/</guid>
+<pubDate>Mon, 28 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>日立の「AIリフト＆シフト」は、既存プロセスを変えずにAIを素早く入れる段階から、全社の業務プロセスをAI前提に変え、将来はAI同士が自律実行して人が監督する段階へ進む構想。NTTドコモでは属人性の高いパッチ適用をAIが一気通貫で担い最後に人が判断する形にして作業時間を約64％短縮し、情報システム部が社内FDEとして現場に入り、事例を標準化した「AXカタログ」を他部門で使い知見を型へ戻す循環を回すことで、部門ごとのエージェント乱立を防ぐ。AIシフトでは人とAIの責任分界、ガードレール、利用規約を含むAIガバナンスとデータマネジメントを全社共通基盤として整えることが要点で、Hitachi Digitalは人の関与をHuman-in-the-loopからHuman-on-the-loopへ移す方向を示す。</description>
+</item>
+<item>
+<title>野村総合研究所、企業のマーケティング知見を資産化する「AIマーケター」の構築・活用を支援（野村総合研究所、2026/12/22）</title>
+<link>https://www.nri.com/jp/news/newsrelease/20261222_1.html</link>
+<guid isPermaLink="true">https://www.nri.com/jp/news/newsrelease/20261222_1.html</guid>
+<pubDate>Mon, 28 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>NRIが12月22日に始めた支援は、汎用生成AIに分析を代行させるのではなく、企業固有の顧客データ・判断基準・成功失敗の経験といった組織の集合知をAIに取り込み、活用できる形で蓄積する「AIによる組織能力の資産化」を掲げる。担当者の異動・退職で判断基準や施策立案のナレッジ継承が途切れる課題に対し、AIを使った暗黙知の収集、組織・業務・ルール・判断条件を体系化するオントロジーによる業務知識の管理、回答評価から改善までをAI化した自律成長の方法論で、企業固有の知識を維持管理しながら実装する。特定ユースケースのPoCから段階的に広げ、マーケティング組織そのものの成長速度を引き上げるという設計。</description>
+</item>
+<item>
+<title>ER&amp;D Pulse 2027 | Realizing Engineering's new ambition（Capgemini、2026/12/14、英語）</title>
+<link>https://www.capgemini.com/gb-en/insights/research-library/engineering-research-development-pulse-2027/</link>
+<guid isPermaLink="true">https://www.capgemini.com/gb-en/insights/research-library/engineering-research-development-pulse-2027/</guid>
+<pubDate>Mon, 28 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>Capgemini Research Instituteが売上5億ドル超の組織の部長級以上1,500人を調査したエンジニアリング・R&amp;D報告。65％が3年以内にAIで高い生産性効果を期待する一方、全社・財務成果に結びついた測定可能な効果を報告するのは9％にとどまる。3年以内に複数ワークフローへ展開する見込み35％、中核業務に組み込む見込み23％に対し、運営モデル自体の変革を見込むのは16％で、導入計画と組織の作り替えの野心に差がある。人の監督下でエージェントがワークフローを主導する形は現在の約1％から3年で20％へ増える見通しで、エンジニアは要件定義・検証・例外対応・最終判断へ責任を移す。優先策は、将来の運営モデルと意思決定権の定義、人とエージェントと適応型ワークフローを中心にした働き方の再設計、自律性と人の説明責任の明確化など5つ。</description>
+</item>
+<item>
+<title>Gartner Survey Finds Only 24% of Executives Say Their C-Suite Shares Accountability for Technology Workforce Enablement Outcomes（Gartner、2026/12/16、英語）</title>
+<link>https://www.gartner.com/en/newsroom/press-releases/2026-12-16-gartner-survey-finds-only-24-percent-of-executives-say-their-c-suite-shares-accountability-for-technology-workforce-enablement-outcomes</link>
+<guid isPermaLink="true">https://www.gartner.com/en/newsroom/press-releases/2026-12-16-gartner-survey-finds-only-24-percent-of-executives-say-their-c-suite-shares-accountability-for-technology-workforce-enablement-outcomes</guid>
+<pubDate>Mon, 28 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>Gartnerが売上10億ドル以上の企業のCスイート251人を調査。AI成果に結びつく技術人材育成の責任をCスイート全体で共有していると答えたのは24％だけだった一方、非技術部門の責任者の下で働く従業員の平均22％が技術の構築・運用・実装を担い、81％が過去3年で技術人材を増やしていた。つまり技術リーダーシップはIT部門の外へ分散し、各部門は孤立した問題へのツール導入ではなく、プロセス・ワークフロー・意思決定の再設計に投資している。ただし自部門に十分な理解があると答えたのは32％、どの技術判断を自部門で決められ何が全社調整を要するか明確なのは36％にとどまる。GartnerはCIOの役割を技術の所有から企業全体がAIを使える状態づくりへ移し、構築と運用の役割分担、プラットフォーム提供のSLA、人事と連携した部門横断の人材育成を定めるよう提言する。</description>
+</item>
+<item>
 <title>エージェント時代の組織設計の要諦　人とエージェントのハイブリッドマネジメントを成功に導く3つのポイント（東洋経済オンライン／Yahoo!ファイナンス、2026/12/25）</title>
 <link>https://finance.yahoo.co.jp/news/detail/19641148cc065bccef9f19ae7e24d70076babeee</link>
 <guid isPermaLink="true">https://finance.yahoo.co.jp/news/detail/19641148cc065bccef9f19ae7e24d70076babeee</guid>
