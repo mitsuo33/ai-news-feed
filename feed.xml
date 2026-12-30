@@ -5,6 +5,42 @@
 <description>Museが毎朝収集する「AIネイティブな組織」関連記事のコレクション</description>
 <language>ja</language>
 <item>
+<title>調査リリース：AI時代、管理職の役割はどう変わる？（NEWSCAST／JACリクルートメント、2026/12/25）</title>
+<link>https://newscast.jp/smart/news/7295091</link>
+<guid isPermaLink="true">https://newscast.jp/smart/news/7295091</guid>
+<pubDate>Wed, 30 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>JACリクルートメントが中途採用権者600人を対象に2026年10月に行った調査。勤務先でAIを導入しているのは58.8％、従業員1,000人以上の企業では79.5％に上る。AIで業務の一部を代替できる場合の対応は、「AIと人に任せる業務を明確に分ける」32.2％、「人が担当する職務内容・役割を再定義」27.3％、「別の職務・部署へ配置転換」25.7％の順で、大企業ほどリスキリングや配置転換の検討が進む。管理職の役割では、AI導入企業ほど「KPIや業績の進捗把握・管理はAIが担う部分が増える」（79.6％）と「正解のない状況で判断し、意思決定する力がより重要になる」（83.9％）の両方を強く意識しており、データ収集・分析はAI、最終判断と責任は人という分担が鮮明になる。管理職には、業務を洗い出してAIと人の切り分けを設計する業務再設計力と、メンバーにAI活用を定着させる組織マネジメント力が求められるという。</description>
+</item>
+<item>
+<title>パナソニックHD、AI・ロボティクス研究開発本部を新設 - グループCAIOが語るAI戦略（マイナビニュース、2026/10/05）</title>
+<link>https://news.mynavi.jp/article/20261005-5079163/</link>
+<guid isPermaLink="true">https://news.mynavi.jp/article/20261005-5079163/</guid>
+<pubDate>Wed, 30 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>パナソニックホールディングスが2026年4月にグループCAIOを新設し、10月1日にその傘下へAI・ロボティクス研究開発本部を置いた。「AI-driven Transformation」は事業モデルの進化、業務プロセスの変革、組織カルチャーの変革の3つを軸とし、業務プロセスではAIを前提とした組織構造とプロセス、モノづくりを再構築する。各事業会社が個別にAIを開発・活用する現状は現場に近い反面ガバナンスが効きにくいため、グループ共通のAI方針、エージェントプラットフォーム、再利用のための社内マーケットプレイスを整え、トークンコスト管理やセキュリティも含めて統制する。基盤は、外部の先端モデルを使う層と、自社の独自知識・暗黙知を蓄積する「ソブリン知識層」、実行結果を評価して知識とスキルを強化する学習ループなど5層で構成する。榊原CAIOは「AIは組織能力の増幅器。旧態依然の組織では生産性を下げる危険もある」とし、組織全体が自ら必要なソリューションを作れる文化・体質づくりを掲げる。</description>
+</item>
+<item>
+<title>Spoiler Alert: The Future of Work Is Already Here（SAP、2026/10/07、英語）</title>
+<link>https://news.sap.com/2026/10/future-of-work-is-here/</link>
+<guid isPermaLink="true">https://news.sap.com/2026/10/future-of-work-is-here/</guid>
+<pubDate>Wed, 30 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>SAP SuccessFactorsのFuture of Work Research Labが、従業員2,718人、Cスイート500人、人事幹部60人などへの調査をもとに、仕事の変化はすでに起きているが組織が意図して設計できていないと指摘する。88％がAIで自分の仕事が変わったと答える一方、その半数は上司や組織からの意味ある指針なしに起き、55〜70％は期待される変化について明確な指針を受けていない。Cスイートの72％は、AIで仕事を変革していると称する組織の多くが実際は既存の仕事を速く自動化しているだけだと見る。提言する6つの転換は、スペシャリストからジェネラリストへ、固定した職務から動的な役割へ、ピラミッド型からダイヤモンド型組織へ、成果物からインパクトへ、中央集権から分散した意思決定へ、人材管理からセルフリーダーシップへ。人事部門自体も、定型業務の自動化、タスク・ワークフロー・役割・チームの再設計主導、採用・育成・配置・評価・報酬の作り替えという3つの柱で変わる必要があるとする。</description>
+</item>
+<item>
+<title>AI agents are ready to act. Is government ready to let them?（FedScoop／ServiceNow、2026/12/04、英語）</title>
+<link>https://fedscoop.com/ai-agents-are-ready-to-act-is-goverment-ready/</link>
+<guid isPermaLink="true">https://fedscoop.com/ai-agents-are-ready-to-act-is-goverment-ready/</guid>
+<pubDate>Wed, 30 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>ServiceNowが19カ国・12業種のIT幹部285人を調査した「The New CIO Mandate」では、9割超のCIOがエージェント型AIを試行・導入している一方、自律実行に向けて職務・ワークフロー・統制を再設計したのはわずか5％にとどまる。74％がデータの正確さ・アクセス・管理の不足を障壁に挙げた。ServiceNowのMike Hurt氏は、エージェントの権限は、サービスが改善し定めた範囲内で動くことを示せたときにだけ広げるべきだと論じる。進め方は、自動化したいタスクではなく改善すべきサービス成果から始めること、エージェントが単独で進めてよい行動と人の承認が要る行動の境界をワークフローに組み込むこと、例外の引き継ぎ先に担当者を置き、判断に使った情報・変更内容・承認者を記録すること、そして不完全な記録や矛盾する指示も含めて検証すること。進捗は、説明責任を保ちながらAIがどれだけの業務を安全に完結できるかで測るべきだという。</description>
+</item>
+<item>
 <title>Allied Telesis accelerates its AI-native transformation with Microsoft Copilot（Microsoft Customer Stories、2026年、英語）</title>
 <link>https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</link>
 <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</guid>
