@@ -5,6 +5,42 @@
 <description>Museが毎朝収集する「AIネイティブな組織」関連記事のコレクション</description>
 <language>ja</language>
 <item>
+<title>Allied Telesis accelerates its AI-native transformation with Microsoft Copilot（Microsoft Customer Stories、2026年、英語）</title>
+<link>https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</link>
+<guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>アライドテレシスが「AIネイティブカンパニー」への進化を掲げる事例。2026年2月の中期経営計画で、AIを最大限活用して従業員が付加価値創造に集中できるよう事業・業務構造を作り替え、3年で累計30万時間の削減を目指すとした。推進テーマは、全社員が自然にAIを使える環境づくり、AI導入を前提とした業務プロセスの再設計、全社AI基盤とガバナンスの構築の3つ。2026年3月に日本国内の全従業員へCopilotを一斉配布し、部門横断のアンバサダー制度と拠点巡回型の研修で定着を進めた結果、約6カ月で利用率90％超、個人利用分も含め1,000超のAIエージェントが現場で作られた。ただし時間削減は中間目標にすぎず、真の競争優位はAIを前提に業務プロセスと組織構造そのものを変えることにあるとし、「AIファースト」で従来の当たり前だった業務・構造を再定義する段階へ進むという。</description>
+</item>
+<item>
+<title>アビームコンサルティングとNotion、AIを前提とした業務・組織運営への転換を支援する新サービスを提供開始（Web担当者Forum／アビームコンサルティング、2026/09/17）</title>
+<link>https://webtan.impress.co.jp/r/prtimes/items/000000071.000123981</link>
+<guid isPermaLink="true">https://webtan.impress.co.jp/r/prtimes/items/000000071.000123981</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>アビームコンサルティングとNotion Labs Japanが2026年10月から始めた「ナレッジ起点AI組織変革支援サービス」。課題認識は、AIエージェントを入れても、参照すべき情報が社内に分散し、業務の勘所や判断理由といった暗黙知が個人に留まっていては、個別業務の効率化を超えた全社変革につながらないこと。企業ナレッジをAIが参照できる形に構造化して継続更新される基盤にし、それを起点に人とAIの役割・業務プロセス・組織運営を一体で再設計する。Notionを全社・部門のナレッジとエージェント活用の基盤「Agent OS」と位置づけ、AI CoE構築を含む変革構想、標準機能の定着、基幹システム連携とカスタムエージェント開発までを一貫支援する。経営の意思決定、部門の業務プロセス、現場オペレーションの3領域で、経営と現場が同じ情報と文脈を共有できる状態を目指す。</description>
+</item>
+<item>
+<title>Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase（Gartner、2026/12/08、英語）</title>
+<link>https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase</link>
+<guid isPermaLink="true">https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>Gartnerがインフラ・運用とAI戦略を担う上級技術リーダー298人を2026年6〜8月に調査。35％の組織がAIを少数の本番領域に限定しており、パイロット段階に留まっていると読む。Gartnerの診断は「AIの問題だと思っているが、実際は運営モデルの問題」で、人向けに設計されたプロセスのまま自律システムを拡大しようとしていることが要因だという。処方箋は3つ——自律システム向けガバナンスの確立（エージェントがどう決め、どこで人が介入し、誰が責任を持つかを定める）、ROI指標から意思決定速度・レジリエンス・適応力といった価値指標への転換、そして手作業と人の調整を前提にした運営モデルをエージェント時代向けに再設計すること。31％が、明確で測定可能な事業価値やROIを示せないことを拡大の最大の障壁に挙げた。2029年までに70％の企業がITインフラ運用にエージェント型AIを導入するという予測も示す。</description>
+</item>
+<item>
+<title>AI Agents are Only the Beginning: Deloitte Survey Examines the AI Readiness Gap and Reveals How Enterprises Can Prepare for Agentic Success（Deloitte、2026/08/12、英語）</title>
+<link>https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success.html</link>
+<guid isPermaLink="true">https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success.html</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>Deloitteが米国の事業・ITリーダー501人を2026年4〜6月に調査（いずれもエージェント型AIを少なくとも試行中）。4年以内に業務プロセスの約半数がAIエージェント前提に再設計・再構築されると74％が予想し、61％は大半のエージェントが人の監督下で概ね自律的になると見込む。一方で準備は薄く、業務プロセスがエージェントに十分備わっていると答えたのは21％（高度に備わっているのは5％）、部門横断のマルチエージェントを規模展開できているのは15％、人材面の準備ができているのは25％にとどまる。多くは既存プロセスの上にエージェントを「重ねる」段階で、2年以内に大半のプロセスが再設計されると見るのは31％。障壁は、統一されたアクセス可能なデータの不足72％、エージェントを信頼・統治できないこと70％、統合のコストと複雑さ67％。約3分の2が事業モデル自体を見直しており、エージェント導入を到達点ではなく、プロセス・人材・運営モデル・組織構造の再設計の起点と捉えるべきだという。</description>
+</item>
+<item>
 <title>NTTドコモ×日立が協創で挑む、AIを中核とした社会インフラ変革 【前編】人とAIの「共進化」により安定運用と成長の持続を（日立、2026/11/30）</title>
 <link>https://www.hitachi.com/ja-jp/products/digital/highlights/insights/salon/dh260005/</link>
 <guid isPermaLink="true">https://www.hitachi.com/ja-jp/products/digital/highlights/insights/salon/dh260005/</guid>
