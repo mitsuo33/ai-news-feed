@@ -5,6 +5,42 @@
 <description>Museが毎朝収集する「AIネイティブな組織」関連記事のコレクション</description>
 <language>ja</language>
 <item>
+<title>メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Native 化を加速（Google Cloud 公式ブログ、2026/12/23）</title>
+<link>https://cloud.google.com/blog/ja/topics/customers/mercari-utilizes-google-clouds-ai-development-and-operations-platform-and-tpus</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/ja/topics/customers/mercari-utilizes-google-clouds-ai-development-and-operations-platform-and-tpus</guid>
+<pubDate>Thu, 31 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>メルカリは「AI-Native for Hypergrowth」を掲げ、本当のAI-Native化とはAIを前提に働き方や組織構造、意思決定を根本から考え直すことだと定義する。2025年7月に33領域から約100名が集まるAI Task Forceを立ち上げ、3,800を超える業務プロセスを見直した結果、全従業員のAIツール利用率は2026年1月時点で100％、エンジニア1名あたりの開発量はAI導入前の約7.6倍、業務時間の削減は推計約49.5万時間となった。現在は常設組織「AI Management Office」へ移行し、現場では3〜5名のプロダクトエンジニアと1名のプロダクトマネージャーによる少人数チーム「AI Pods」を導入、エンジニアがデザイン・テスト・分析を担い、デザイナーが開発を担うなど役割の越境を進める。開発工程全体にAIを置く「Build with AI」と、エージェントが力を発揮できる基盤を整える「Build for AI」を両輪とし、組織変革と業務変革を連動させる設計が核にある。</description>
+</item>
+<item>
+<title>大河原克行のNewsInsight(474) NECがつくった「AIだけの部署」、本当の狙い（マイナビニュース、2026/09/16）</title>
+<link>https://news.mynavi.jp/article/newsinsight-474/</link>
+<guid isPermaLink="true">https://news.mynavi.jp/article/newsinsight-474/</guid>
+<pubDate>Thu, 31 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>国内</category>
+<description>NECが2026年8月1日に新設したAIだけの社内組織「コーポレートAI・Workforce部門」の解説。AI部門長、CxO機能を持つAIボード、AIマネージャー、AI社員の4階層で構成し、職務定義から実行、自己進化までをAIが自律的に行う一方、最終的な評価・意思決定と品質・ガバナンスの統制は人が担う。業務ニーズに応じてAIマネージャーがAI社員を生成して役割を任命し、行動基準や社内規定といった判断基準を組み込む。AIマネージャーは日報・週次サーベイ・トークン使用量で品質・状態・コストを管理し、AIボードは週次に審議・決議して組織改善を提案する。活動は「AI統合マネジメントコックピット」で可視化し、経営層が成果・コスト・事業状況に応じて人とAIのリソース配分を最適化する。業務をこの部門へ集約することで、個別部門ごとにエージェントが分散構築されるのを抑え、統制の取れたAI活用を目指す。NECは2030年に向けたAIネイティブカンパニーを掲げ、人は方向性の提示・最終承認・統治を担う役割へ移るとする。</description>
+</item>
+<item>
+<title>PwC’s 2026 Digital Trends in Operations: How AI Reinvents Enterprise Performance（PwC、2026年、英語）</title>
+<link>https://www.pwc.com/us/en/services/consulting/supply-chain-operations/library/digital-trends-operations-survey.html</link>
+<guid isPermaLink="true">https://www.pwc.com/us/en/services/consulting/supply-chain-operations/library/digital-trends-operations-survey.html</guid>
+<pubDate>Thu, 31 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>PwCが米国のオペレーション・サプライチェーン責任者767人を調査。83％がAIエージェントと自動化で従来の部門サイロの解体が加速すると見る一方、AI戦略を事業部門全体に完全に組み込んだのは27％、エージェントに業務プロセス全体を任せることに抵抗がないのは37％にとどまる。サイロ型・部分統合型の組織の94％がより水平でネットワーク型の運営構造へ移ると予想するが、現在その形で運営できているのは41％だけ。先行する約4％の企業は、AIの全社組み込み、エージェント拡大の障壁のなさ、水平型構造、技術投資の成果をすべて満たし、技術を部門サイロではなくワークフロー全体に接続している。PwCは、AI導入と並行して運営モデル自体を見直し、部門の成果ではなく部門横断の成果に報いること、人と機械の協働は自然には生まれないため高付加価値な役割への移行支援を欠かせないことと提言する。</description>
+</item>
+<item>
+<title>AI Security: Redesign Your Operating Model（Accenture、2026/11/17、英語）</title>
+<link>https://www.accenture.com/en/insights/security/operating-model-security</link>
+<guid isPermaLink="true">https://www.accenture.com/en/insights/security/operating-model-security</guid>
+<pubDate>Thu, 31 Dec 2026 23:00:00 GMT</pubDate>
+<category>AI組織</category>
+<category>海外</category>
+<description>AI投資から広く持続的な価値を得ている経営幹部は4分の1にとどまり、深い原因は運営モデルにあるとAccentureは論じる。人とAIがどう働くかを前提に設計し直し、AIが意思決定の担い手と場所を変えることで生じるリスクに、セキュリティを最初から組み込む必要がある。進化した運営モデルの5つの転換は、タスクから意思決定へ、部門主導の仕事から端から端までの成果へ、人とエージェントを一体で管理すること（主導は人）、人数あたりコストから成果あたりコストへ、そして意思決定の履歴から学びを蓄積すること。53％の従業員がAIの誤りの責任者が誰か分からないという調査も引き、成果に責任が紐づく形でCスイート全体が分担し、単一の説明責任者を明確にすること、暗黙知や判断履歴といった組織固有の資産を守ることを提言する。</description>
+</item>
+<item>
 <title>調査リリース：AI時代、管理職の役割はどう変わる？（NEWSCAST／JACリクルートメント、2026/12/25）</title>
 <link>https://newscast.jp/smart/news/7295091</link>
 <guid isPermaLink="true">https://newscast.jp/smart/news/7295091</guid>
